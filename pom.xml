@@ -52,7 +52,7 @@
     <tagNameFormat>@{project.artifactId}-@{project.version}</tagNameFormat>
 
     <bacon.version>4.0.0</bacon.version>
-    <eclipse.version>7.8.1.202611041320-r</eclipse.version>
+    <eclipse.version>8.0.0.202612020050-r</eclipse.version>
 
     <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
     <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
